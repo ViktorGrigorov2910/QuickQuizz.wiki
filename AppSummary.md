@@ -1,4 +1,5 @@
 **Welcome to the QuickQuizz wiki:**
+
 General idea of the APP -> Quick Quizes with 3-5 answers
 Techonologies : Java , mySQL ;
 
