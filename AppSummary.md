@@ -11,7 +11,7 @@ SECTIONS -> 3
 * InfoScreen (Information about the app)
 
 
-  TODO(Near Future (End of Feb)):
+TODO(Near Future (End of Feb)):
 * More questions
 * Better Font for Questions
 * Line up Checkboxes
@@ -20,6 +20,6 @@ SECTIONS -> 3
 * Refactor code (better names, ENUMS for questions and answers) 
 * Add database (soon...)
 
-....................................
+.............................................................................................................................................
 
 Project by ViktorGrigorov
